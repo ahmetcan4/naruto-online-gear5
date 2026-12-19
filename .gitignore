@@ -1,0 +1,5 @@
+node_modules/
+gear5.db
+gear5.db-shm
+gear5.db-wal
+.env
